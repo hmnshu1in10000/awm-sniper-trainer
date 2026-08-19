@@ -1,0 +1,6 @@
+{
+  "name": "AWM Sniper Aim Trainer",
+  "description": "An aim trainer designed specifically for Free Fire players to master sniper mechanics, reaction speed, and muscle memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
